@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".BrainPlayApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BrainPlay"
+        tools:targetApi="34">
+
+        <!-- AdMob App ID -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+
+        <!-- Splash Activity -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.BrainPlay.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Game Activities -->
+        <activity android:name=".ui.games.sudoku.SudokuActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.snake.SnakeActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.memorymatch.MemoryMatchActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.blockpuzzle.BlockPuzzleActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.game2048.Game2048Activity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.tictactoe.TicTacToeActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.maze.MazeActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.reaction.ReactionActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.colortap.ColorTapActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.whackamole.WhackAMoleActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.games.numbermemory.NumberMemoryActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Settings Activity -->
+        <activity android:name=".ui.settings.SettingsActivity"
+            android:screenOrientation="portrait" />
+
+    </application>
+
+</manifest>

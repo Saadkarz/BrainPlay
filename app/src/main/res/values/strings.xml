@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BrainPlay</string>
+    <string name="app_tagline">Mini Games Collection</string>
+
+    <!-- Main Menu -->
+    <string name="menu_title">Choose a Game</string>
+    <string name="settings">Settings</string>
+
+    <!-- Game Names -->
+    <string name="game_sudoku">Sudoku</string>
+    <string name="game_snake">Snake</string>
+    <string name="game_memory_match">Memory Match</string>
+    <string name="game_block_puzzle">Block Puzzle</string>
+    <string name="game_2048">2048</string>
+    <string name="game_tic_tac_toe">Tic Tac Toe</string>
+    <string name="game_maze">Maze Escape</string>
+    <string name="game_reaction">Reaction Test</string>
+    <string name="game_color_tap">Color Tap</string>
+    <string name="game_whack_a_mole">Whack-a-Mole</string>
+    <string name="game_number_memory">Number Memory</string>
+
+    <!-- Game Categories -->
+    <string name="category_puzzle">Puzzle</string>
+    <string name="category_arcade">Arcade</string>
+    <string name="category_memory">Memory</string>
+    <string name="category_strategy">Strategy</string>
+    <string name="category_logic">Logic</string>
+    <string name="category_skill">Skill</string>
+
+    <!-- Game Screen -->
+    <string name="score">Score: %d</string>
+    <string name="best_score">Best: %d</string>
+    <string name="level">Level: %d</string>
+    <string name="time">Time: %s</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="restart">Restart</string>
+    <string name="back_to_menu">Main Menu</string>
+    <string name="play_again">Play Again</string>
+
+    <!-- Game Over -->
+    <string name="game_over">Game Over</string>
+    <string name="you_win">You Win!</string>
+    <string name="congratulations">Congratulations!</string>
+    <string name="new_best_score">New Best Score!</string>
+    <string name="your_score">Your Score: %d</string>
+    <string name="your_best">Best Score: %d</string>
+
+    <!-- Pause Menu -->
+    <string name="paused">Paused</string>
+
+    <!-- Sudoku -->
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+    <string name="hint">Hint</string>
+    <string name="notes">Notes</string>
+    <string name="erase">Erase</string>
+    <string name="new_game">New Game</string>
+    <string name="select_difficulty">Select Difficulty</string>
+
+    <!-- Tic Tac Toe -->
+    <string name="player_vs_player">Player vs Player</string>
+    <string name="player_vs_ai">Player vs AI</string>
+    <string name="player_x_wins">Player X Wins!</string>
+    <string name="player_o_wins">Player O Wins!</string>
+    <string name="its_a_draw">It\'s a Draw!</string>
+    <string name="your_turn">Your Turn</string>
+
+    <!-- Memory Match -->
+    <string name="grid_4x4">4×4</string>
+    <string name="grid_6x6">6×6</string>
+    <string name="grid_8x8">8×8</string>
+    <string name="select_grid">Select Grid Size</string>
+    <string name="moves">Moves: %d</string>
+    <string name="pairs_found">Pairs: %d/%d</string>
+
+    <!-- Reaction Test -->
+    <string name="tap_when_green">Tap when the screen turns GREEN!</string>
+    <string name="wait_for_it">Wait for it…</string>
+    <string name="too_early">Too early! Try again.</string>
+    <string name="reaction_time">%d ms</string>
+    <string name="average_time">Average: %d ms</string>
+
+    <!-- Number Memory -->
+    <string name="remember_number">Remember this number</string>
+    <string name="enter_number">Enter the number</string>
+    <string name="correct">Correct!</string>
+    <string name="wrong">Wrong!</string>
+
+    <!-- Settings -->
+    <string name="sound">Sound</string>
+    <string name="vibration">Vibration</string>
+    <string name="reset_scores">Reset All Scores</string>
+    <string name="rate_app">Rate App</string>
+    <string name="about">About</string>
+    <string name="version">Version %s</string>
+    <string name="reset_confirm">Are you sure you want to reset all scores?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="scores_reset">All scores have been reset.</string>
+
+    <!-- Ads -->
+    <string name="ad_banner_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="ad_rewarded_id">ca-app-pub-3940256099942544/5224354917</string>
+</resources>

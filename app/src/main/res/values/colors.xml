@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Dark Theme Colors -->
+    <color name="primary">#8B5CF6</color>
+    <color name="primary_dark">#6D28D9</color>
+    <color name="primary_light">#A78BFA</color>
+    <color name="secondary">#F43F5E</color>
+    <color name="secondary_dark">#E11D48</color>
+    <color name="accent">#00F5FF</color>
+    <color name="accent_dark">#00B8D4</color>
+
+    <!-- Vibrant Backgrounds -->
+    <color name="background_primary">#0A0A12</color>
+    <color name="background_secondary">#12121F</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="surface_light">#252540</color>
+
+    <!-- Electric Category Colors -->
+    <color name="category_puzzle">#A855F7</color>
+    <color name="category_arcade">#F43F5E</color>
+    <color name="category_memory">#0EA5E9</color>
+    <color name="category_strategy">#FACC15</color>
+    <color name="category_logic">#10B981</color>
+    <color name="category_skill">#F97316</color>
+
+    <!-- Neon Glow Overlay Variants -->
+    <color name="glow_purple">#4D8B5CF6</color>
+    <color name="glow_blue">#4D00F5FF</color>
+    <color name="glow_pink">#4DF43F5E</color>
+    <color name="glow_green">#4D10B981</color>
+
+    <!-- Game Specific - Neon Overhaul -->
+    <color name="sudoku_bg">#0D0D15</color>
+    <color name="sudoku_cell">#161626</color>
+    <color name="sudoku_selected">#8B5CF6</color>
+    <color name="sudoku_highlight">#252540</color>
+    <color name="sudoku_error">#F43F5E</color>
+    <color name="sudoku_entered">#00F5FF</color>
+
+    <color name="snake_bg">#080810</color>
+    <color name="snake_body">#10B981</color>
+    <color name="snake_head">#34D399</color>
+    <color name="snake_food">#F43F5E</color>
+
+    <color name="game2048_bg">#0D0D15</color>
+    <color name="tile_2">#1A1A2E</color>
+    <color name="tile_4">#252540</color>
+    <color name="tile_8">#F97316</color>
+    <color name="tile_16">#EA580C</color>
+    <color name="tile_32">#EF4444</color>
+    <color name="tile_64">#DC2626</color>
+    <color name="tile_128">#FACC15</color>
+    <color name="tile_256">#EAB308</color>
+    <color name="tile_512">#10B981</color>
+    <color name="tile_1024">#0EA5E9</color>
+    <color name="tile_2048">#8B5CF6</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_hint">#475569</color>
+    <color name="success">#10B981</color>
+    <color name="warning">#FACC15</color>
+    <color name="error">#F43F5E</color>
+    <color name="info">#0EA5E9</color>
+    <color name="overlay_dark">#E6000000</color>
+    <color name="overlay_light">#26FFFFFF</color>
+    <color name="splash_bg">#0A0A12</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
